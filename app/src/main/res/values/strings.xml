@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HeadFlip</string>
+    <string name="home_subtitle">Pick your decks, mix the squad &amp; flip</string>
+    <string name="home_party_badge">PARTY MIX</string>
+    <string name="home_select_all">Select all</string>
+    <string name="home_clear_selection">Clear</string>
+    <string name="home_surprise_mix">SHUFFLE MIX</string>
+    <string name="home_filter_all">All</string>
+    <string name="home_filter_hype">Hype</string>
+    <string name="home_filter_classic">Classics</string>
+    <string name="home_filter_adult">18+</string>
+    <string name="home_section_adult_title">After Dark 18+</string>
+    <string name="home_section_adult_desc">Spicy party decks unlocked in Settings</string>
+    <string name="home_select_all_adult">Mix 18+</string>
+    <string name="home_select_hint">Tap to build mix • Hold card for instant solo play</string>
+    <string name="home_console_challenge">Challenge</string>
+    <string name="home_console_hints">Hints</string>
+    <string name="home_console_tilt">Tilt</string>
+    <string name="home_console_touch">Touch</string>
+    <string name="home_dock_options">Round options</string>
+    <string name="home_dock_decks_one">1 deck</string>
+    <string name="home_dock_decks_many">%1$d decks</string>
+    <string name="home_dock_play">LET\'S GO</string>
+    <string name="party_mix_title">Party Mix (%1$d)</string>
+    <string name="party_mix_desc">Shuffled words from %1$d selected categories</string>
+    <string name="home_section_builtin">Party Decks</string>
+    <string name="home_section_custom">Your Custom Decks</string>
+    <string name="home_empty_custom">No custom decks yet. Create your own or import a JSON deck!</string>
+    <string name="home_challenge_mode">Challenge Mode</string>
+    <string name="home_challenge_mode_desc">Adds random charades &amp; rules to every card</string>
+    <string name="home_new_deck">New Deck</string>
+    <string name="home_import_json">Import JSON</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_words_count">%1$d words</string>
+    <string name="home_words_remaining">%1$d left</string>
+    <string name="home_adult_badge">18+</string>
+    <string name="home_custom_badge">CUSTOM</string>
+
+    <!-- Pre-game bottom sheet -->
+    <string name="pregame_round_time">Round time</string>
+    <string name="pregame_seconds_short">%1$ds</string>
+    <string name="pregame_controls">Controls</string>
+    <string name="pregame_controls_tilt">Tilt phone (down = got it, up = pass)</string>
+    <string name="pregame_controls_touch">Tilt + touch zones (left = pass, right = got it)</string>
+    <string name="pregame_start">START ROUND</string>
+    <string name="pregame_edit">Edit</string>
+    <string name="pregame_export">Export JSON</string>
+
+    <!-- Game screen -->
+    <string name="game_place_on_forehead">Place phone on your forehead</string>
+    <string name="game_forehead_hint">Hold horizontally facing your friends. Countdown starts automatically once steady!</string>
+    <string name="game_touch_ready_hint">Hold horizontally or tap below when ready</string>
+    <string name="game_start_now">START NOW</string>
+    <string name="game_get_ready">GET READY!</string>
+    <string name="game_correct">GOT IT!</string>
+    <string name="game_pass">PASS!</string>
+    <string name="game_tap_pass">TAP\nPASS</string>
+    <string name="game_tap_correct">TAP\nGOT IT</string>
+    <string name="game_return_neutral">Hold upright for next card</string>
+    <string name="game_pool_reshuffled">All words played — deck reshuffled!</string>
+    <string name="game_exit_title">Leave current round?</string>
+    <string name="game_exit_message">Current round progress will be lost.</string>
+    <string name="game_exit_confirm">Leave</string>
+    <string name="game_exit_cancel">Keep playing</string>
+    <string name="game_tilt_hint_down">Tilt down = Got it</string>
+    <string name="game_tilt_hint_up">Tilt up = Pass</string>
+    <string name="game_hold_steady">Hold steady — locking on…</string>
+    <string name="game_streak_badge">🔥 x%1$d</string>
+    <string name="game_pause_title">PAUSED</string>
+    <string name="game_pause_resume">RESUME</string>
+    <string name="game_pause_skip_word">NEW WORD</string>
+    <string name="game_pause_exit">END ROUND</string>
+    <string name="game_pause_desc">Timer frozen. Pass the phone or adjust hints below.</string>
+    <string name="game_action_pause">Pause</string>
+
+    <!-- Challenge modifiers -->
+    <string name="challenge_act_only">Act it out — no words!</string>
+    <string name="challenge_hum_or_sound">Hum or make sounds only!</string>
+    <string name="challenge_one_word">One-word clue only!</string>
+    <string name="challenge_yes_no_only">Yes / No questions only!</string>
+    <string name="challenge_no_hands">Describe with NO hands!</string>
+    <string name="challenge_rhyme_clue">Give a rhyming clue!</string>
+    <string name="challenge_explain_like_five">Explain like I\'m 5!</string>
+    <string name="challenge_slow_motion">Slow-motion mime!</string>
+
+    <!-- Round summary -->
+    <string name="summary_title">TIME\'S UP!</string>
+    <string name="summary_rank_legend">👑 PARTY GOAT!</string>
+    <string name="summary_rank_fire">🔥 PURE FIRE!</string>
+    <string name="summary_rank_great">⚡ SOLID VIBE!</string>
+    <string name="summary_rank_fun">💀 WARM-UP RUN</string>
+    <string name="summary_score_label">SCORE</string>
+    <string name="summary_correct_count">%1$d got it</string>
+    <string name="summary_pass_count">%1$d passed</string>
+    <string name="summary_streak_best">🔥 Streak x%1$d</string>
+    <string name="summary_accuracy">%1$d%% accuracy</string>
+    <string name="summary_referee_hint">Tap any card below to flip its result (Got it ↔ Pass)</string>
+    <string name="summary_filter_all">All (%1$d)</string>
+    <string name="summary_filter_correct">Got it (%1$d)</string>
+    <string name="summary_filter_pass">Pass (%1$d)</string>
+    <string name="summary_no_words">No cards completed this round.</string>
+    <string name="summary_play_again">PLAY AGAIN</string>
+    <string name="summary_back_decks">ALL DECKS</string>
+
+    <!-- Custom deck editor -->
+    <string name="editor_title_new">Create Custom Deck</string>
+    <string name="editor_title_edit">Edit Custom Deck</string>
+    <string name="editor_name_label">Deck name</string>
+    <string name="editor_name_placeholder">e.g. Friday Night Crew</string>
+    <string name="editor_desc_label">Short description (optional)</string>
+    <string name="editor_desc_placeholder">Inside jokes &amp; party classics</string>
+    <string name="editor_icon_label">Icon</string>
+    <string name="editor_theme_label">Neon color theme</string>
+    <string name="editor_adult_label">Mark as 18+ deck</string>
+    <string name="editor_words_label">Words (%1$d) — min. 5 required</string>
+    <string name="editor_add_word_placeholder">Type a word or paste multiple lines</string>
+    <string name="editor_add_button">Add</string>
+    <string name="editor_bulk_hint">Tip: paste a list with one word per line to add many at once.</string>
+    <string name="editor_save">SAVE DECK</string>
+    <string name="editor_delete">Delete deck</string>
+    <string name="editor_delete_confirm_title">Delete this deck?</string>
+    <string name="editor_delete_confirm_msg">This action cannot be undone.</string>
+    <string name="editor_export">Export JSON</string>
+    <string name="editor_error_name">Enter a deck name.</string>
+    <string name="editor_error_words">Add at least 5 unique words.</string>
+
+    <!-- Import / Export messages -->
+    <string name="import_success">Imported deck: %1$s</string>
+    <string name="import_error_size">File is too large (max 512 KB).</string>
+    <string name="import_error_json">Invalid JSON format.</string>
+    <string name="import_error_schema">Unsupported deck schema version.</string>
+    <string name="import_error_title">Deck JSON is missing a title.</string>
+    <string name="import_error_few_words">Deck must contain at least 5 words.</string>
+    <string name="import_error_many_words">Deck exceeds the 2000-word limit.</string>
+    <string name="export_success">Deck exported to JSON.</string>
+    <string name="export_error">Could not export deck.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_gameplay">Gameplay</string>
+    <string name="settings_round_duration">Round duration</string>
+    <string name="settings_sound">Party sound effects</string>
+    <string name="settings_sound_desc">Synthesized arcade tones for ticks, hits and passes</string>
+    <string name="settings_vibration">Haptic vibration</string>
+    <string name="settings_vibration_desc">Vibrate on score, pass and time up</string>
+    <string name="settings_touch">Touch controls</string>
+    <string name="settings_touch_desc">Tap left side to pass, right side for got it</string>
+    <string name="settings_hints">Hints for explainers</string>
+    <string name="settings_hints_desc">Show quick clue keywords under the word to help friends explain</string>
+    <string name="settings_challenge">Challenge / Charades mode</string>
+    <string name="settings_challenge_desc">Show a random rule modifier on each card</string>
+    <string name="settings_section_content">Content &amp; Language</string>
+    <string name="settings_adult">Show After Dark 18+ zone</string>
+    <string name="settings_adult_desc">Unlocks 8 spicy adult-oriented categories in a separate 18+ zone</string>
+    <string name="settings_ui_language">App language</string>
+    <string name="settings_word_language">Word deck language</string>
+    <string name="settings_lang_system">System</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_pl">Polski</string>
+    <string name="settings_reset_session">Reset played words</string>
+    <string name="settings_reset_session_desc">Allow previously played words to appear again in this session</string>
+    <string name="settings_reset_done">Session word pool reset!</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_about_desc">HeadFlip v%1$s • Open Source (GNU GPL-3.0)\n100%% offline • No ads • No tracking</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_close">Close</string>
+</resources>

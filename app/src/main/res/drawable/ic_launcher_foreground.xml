@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:translateX="6.23"
+        android:translateY="13.79"
+        android:scaleX="0.1700"
+        android:scaleY="0.1700">
+
+        <!-- Head soft neon outer glow -->
+        <path
+            android:pathData="M150,388 C162,358 168,336 162,312 C154,294 132,272 128,228 C124,164 168,118 232,118 C276,118 308,138 324,168 C332,183 336,200 335,216 C334,228 331,238 333,246 C335,253 342,262 349,274 C354,282 350,291 340,294 L333,296 C332,302 337,306 338,311 C339,315 335,320 330,322 C334,326 334,332 329,336 C326,339 327,347 324,356 C320,370 306,376 286,374 L264,371 C256,385 253,400 252,414 C214,414 180,400 150,388 Z"
+            android:strokeWidth="22"
+            android:strokeAlpha="0.22"
+            android:strokeLineJoin="round"
+            android:strokeLineCap="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="120"
+                    android:startY="265"
+                    android:endX="360"
+                    android:endY="265"
+                    android:type="linear">
+                    <item android:color="#9A3DFF" android:offset="0" />
+                    <item android:color="#6A6BFF" android:offset="0.48" />
+                    <item android:color="#00F0FF" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Head dark fill & depth facet -->
+        <path android:pathData="M150,388 C162,358 168,336 162,312 C154,294 132,272 128,228 C124,164 168,118 232,118 C276,118 308,138 324,168 C332,183 336,200 335,216 C334,228 331,238 333,246 C335,253 342,262 349,274 C354,282 350,291 340,294 L333,296 C332,302 337,306 338,311 C339,315 335,320 330,322 C334,326 334,332 329,336 C326,339 327,347 324,356 C320,370 306,376 286,374 L264,371 C256,385 253,400 252,414 C214,414 180,400 150,388 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="125"
+                    android:startY="120"
+                    android:endX="355"
+                    android:endY="415"
+                    android:type="linear">
+                    <item android:color="#ED1A153A" android:offset="0" />
+                    <item android:color="#F70C0E20" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path
+            android:pathData="M220,322 C225,343 237,357 256,365 L266,370 C257,385 253,399 252,412 C228,396 217,366 220,322 Z"
+            android:fillColor="#5A6CFF"
+            android:fillAlpha="0.18" />
+
+        <!-- Head crisp neon stroke -->
+        <path
+            android:pathData="M150,388 C162,358 168,336 162,312 C154,294 132,272 128,228 C124,164 168,118 232,118 C276,118 308,138 324,168 C332,183 336,200 335,216 C334,228 331,238 333,246 C335,253 342,262 349,274 C354,282 350,291 340,294 L333,296 C332,302 337,306 338,311 C339,315 335,320 330,322 C334,326 334,332 329,336 C326,339 327,347 324,356 C320,370 306,376 286,374 L264,371 C256,385 253,400 252,414 C214,414 180,400 150,388 Z"
+            android:strokeWidth="12"
+            android:strokeLineJoin="round"
+            android:strokeLineCap="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="120"
+                    android:startY="265"
+                    android:endX="360"
+                    android:endY="265"
+                    android:type="linear">
+                    <item android:color="#9A3DFF" android:offset="0" />
+                    <item android:color="#6A6BFF" android:offset="0.48" />
+                    <item android:color="#00F0FF" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Jawline accent -->
+        <path
+            android:pathData="M218,318 C223,341 236,356 256,365 L276,373"
+            android:strokeWidth="7"
+            android:strokeAlpha="0.88"
+            android:strokeLineCap="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="215"
+                    android:startY="318"
+                    android:endX="280"
+                    android:endY="375"
+                    android:type="linear">
+                    <item android:color="#7B5CFF" android:offset="0" />
+                    <item android:color="#00D4FF" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Glowing card / phone held at forehead -->
+        <group
+            android:translateX="296"
+            android:translateY="198"
+            android:rotation="-19">
+
+            <!-- Depth rim -->
+            <path
+                android:pathData="M-49.00,-31.00 L33.00,-31.00 A15.00,15.00 0 0,1 48.00,-16.00 L48.00,22.00 A15.00,15.00 0 0,1 33.00,37.00 L-49.00,37.00 A15.00,15.00 0 0,1 -64.00,22.00 L-64.00,-16.00 A15.00,15.00 0 0,1 -49.00,-31.00 Z"
+                android:fillColor="#8C0B132B"
+                android:strokeColor="#00C8FF"
+                android:strokeWidth="4.5"
+                android:strokeAlpha="0.55" />
+
+            <!-- Soft outer neon glow for card -->
+            <path
+                android:pathData="M-41.00,-34.00 L41.00,-34.00 A15.00,15.00 0 0,1 56.00,-19.00 L56.00,19.00 A15.00,15.00 0 0,1 41.00,34.00 L-41.00,34.00 A15.00,15.00 0 0,1 -56.00,19.00 L-56.00,-19.00 A15.00,15.00 0 0,1 -41.00,-34.00 Z"
+                android:strokeColor="#00F0FF"
+                android:strokeWidth="18"
+                android:strokeAlpha="0.22" />
+
+            <!-- Card dark glass body -->
+            <path
+                android:pathData="M-41.00,-34.00 L41.00,-34.00 A15.00,15.00 0 0,1 56.00,-19.00 L56.00,19.00 A15.00,15.00 0 0,1 41.00,34.00 L-41.00,34.00 A15.00,15.00 0 0,1 -56.00,19.00 L-56.00,-19.00 A15.00,15.00 0 0,1 -41.00,-34.00 Z"
+                android:fillColor="#B00B1228" />
+            <path android:pathData="M-41.00,-34.00 L41.00,-34.00 A15.00,15.00 0 0,1 56.00,-19.00 L56.00,19.00 A15.00,15.00 0 0,1 41.00,34.00 L-41.00,34.00 A15.00,15.00 0 0,1 -56.00,19.00 L-56.00,-19.00 A15.00,15.00 0 0,1 -41.00,-34.00 Z">
+                <aapt:attr name="android:fillColor">
+                    <gradient
+                        android:startX="-56"
+                        android:startY="-34"
+                        android:endX="56"
+                        android:endY="34"
+                        android:type="linear">
+                        <item android:color="#5700F0FF" android:offset="0" />
+                        <item android:color="#384A5BFF" android:offset="0.55" />
+                        <item android:color="#4D8B3DFF" android:offset="1" />
+                    </gradient>
+                </aapt:attr>
+            </path>
+
+            <!-- Diagonal glass sheen clipped to card -->
+            <group>
+                <clip-path android:pathData="M-41.00,-34.00 L41.00,-34.00 A15.00,15.00 0 0,1 56.00,-19.00 L56.00,19.00 A15.00,15.00 0 0,1 41.00,34.00 L-41.00,34.00 A15.00,15.00 0 0,1 -56.00,19.00 L-56.00,-19.00 A15.00,15.00 0 0,1 -41.00,-34.00 Z" />
+                <path android:pathData="M8,-40 L62,-40 L34,40 L-14,40 Z">
+                    <aapt:attr name="android:fillColor">
+                        <gradient
+                            android:startX="-14"
+                            android:startY="0"
+                            android:endX="62"
+                            android:endY="0"
+                            android:type="linear">
+                            <item android:color="#38FFFFFF" android:offset="0" />
+                            <item android:color="#00FFFFFF" android:offset="1" />
+                        </gradient>
+                    </aapt:attr>
+                </path>
+            </group>
+
+            <!-- Crisp cyan card frame -->
+            <path
+                android:pathData="M-41.00,-34.00 L41.00,-34.00 A15.00,15.00 0 0,1 56.00,-19.00 L56.00,19.00 A15.00,15.00 0 0,1 41.00,34.00 L-41.00,34.00 A15.00,15.00 0 0,1 -56.00,19.00 L-56.00,-19.00 A15.00,15.00 0 0,1 -41.00,-34.00 Z"
+                android:strokeWidth="8">
+                <aapt:attr name="android:strokeColor">
+                    <gradient
+                        android:startX="-56"
+                        android:startY="-34"
+                        android:endX="56"
+                        android:endY="34"
+                        android:type="linear">
+                        <item android:color="#70FAFF" android:offset="0" />
+                        <item android:color="#00F0FF" android:offset="0.5" />
+                        <item android:color="#38B6FF" android:offset="1" />
+                    </gradient>
+                </aapt:attr>
+            </path>
+        </group>
+
+        <!-- UP Flip Arrow glow + body (PASS: Violet -> Hot Magenta) -->
+        <path
+            android:pathData="M404.61,172.42 L427.90,166.61 A138.00,138.00 0 0,0 384.54,95.85 L393.72,85.28 L343.23,84.02 L359.61,124.53 L368.79,113.96 A114.00,114.00 0 0,1 404.61,172.42 Z"
+            android:strokeColor="#FF2E93"
+            android:strokeWidth="12"
+            android:strokeAlpha="0.22"
+            android:strokeLineJoin="round" />
+        <path android:pathData="M404.61,172.42 L427.90,166.61 A138.00,138.00 0 0,0 384.54,95.85 L393.72,85.28 L343.23,84.02 L359.61,124.53 L368.79,113.96 A114.00,114.00 0 0,1 404.61,172.42 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="425"
+                    android:startY="185"
+                    android:endX="340"
+                    android:endY="65"
+                    android:type="linear">
+                    <item android:color="#8B3DFF" android:offset="0" />
+                    <item android:color="#DA32A8" android:offset="0.46" />
+                    <item android:color="#FF2E93" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- DOWN Flip Arrow glow + body (CORRECT: Electric Cyan -> Neon Mint) -->
+        <path
+            android:pathData="M407.72,207.95 L431.66,209.63 A138.00,138.00 0 0,1 412.29,271.08 L424.29,278.29 L376.66,295.09 L379.72,251.50 L391.72,258.71 A114.00,114.00 0 0,0 407.72,207.95 Z"
+            android:strokeColor="#00F5A0"
+            android:strokeWidth="12"
+            android:strokeAlpha="0.22"
+            android:strokeLineJoin="round" />
+        <path android:pathData="M407.72,207.95 L431.66,209.63 A138.00,138.00 0 0,1 412.29,271.08 L424.29,278.29 L376.66,295.09 L379.72,251.50 L391.72,258.71 A114.00,114.00 0 0,0 407.72,207.95 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="425"
+                    android:startY="215"
+                    android:endX="365"
+                    android:endY="315"
+                    android:type="linear">
+                    <item android:color="#0095FF" android:offset="0" />
+                    <item android:color="#00F0FF" android:offset="0.48" />
+                    <item android:color="#00F5A0" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>

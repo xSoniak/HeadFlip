@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HeadFlip</string>
+    <string name="home_subtitle">Zaznacz kategorie, zmiksuj ekipę i lecimy</string>
+    <string name="home_party_badge">PARTY MIX</string>
+    <string name="home_select_all">Wszystkie</string>
+    <string name="home_clear_selection">Wyczyść</string>
+    <string name="home_surprise_mix">LOSUJ MIX</string>
+    <string name="home_filter_all">Wszystkie</string>
+    <string name="home_filter_hype">Hype</string>
+    <string name="home_filter_classic">Klasyki</string>
+    <string name="home_filter_adult">18+</string>
+    <string name="home_section_adult_title">Strefa 18+</string>
+    <string name="home_section_adult_desc">Pikantne talie odblokowane w Ustawieniach</string>
+    <string name="home_select_all_adult">Miks 18+</string>
+    <string name="home_select_hint">Kliknij = dodaj do miksu • Przytrzymaj = szybki start</string>
+    <string name="home_console_challenge">Wyzwania</string>
+    <string name="home_console_hints">Podpowiedzi</string>
+    <string name="home_console_tilt">Tilt</string>
+    <string name="home_console_touch">Dotyk</string>
+    <string name="home_dock_options">Opcje rundy</string>
+    <string name="home_dock_decks_one">1 kategoria</string>
+    <string name="home_dock_decks_many">%1$d kategorie</string>
+    <string name="home_dock_play">LECIMY!</string>
+    <string name="party_mix_title">Imprezowy Mix (%1$d)</string>
+    <string name="party_mix_desc">Pomieszane hasła z %1$d wybranych kategorii</string>
+    <string name="home_section_builtin">Kategorie imprezowe</string>
+    <string name="home_section_custom">Twoje własne talie</string>
+    <string name="home_empty_custom">Nie masz jeszcze własnych talii. Stwórz swoją lub zaimportuj plik JSON!</string>
+    <string name="home_challenge_mode">Tryb wyzwań</string>
+    <string name="home_challenge_mode_desc">Dodaje losowe zasady kalamburów do każdego hasła</string>
+    <string name="home_new_deck">Nowa talia</string>
+    <string name="home_import_json">Importuj JSON</string>
+    <string name="home_settings">Ustawienia</string>
+    <string name="home_words_count">%1$d haseł</string>
+    <string name="home_words_remaining">zostało %1$d</string>
+    <string name="home_adult_badge">18+</string>
+    <string name="home_custom_badge">WŁASNA</string>
+
+    <!-- Pre-game bottom sheet -->
+    <string name="pregame_round_time">Czas rundy</string>
+    <string name="pregame_seconds_short">%1$d s</string>
+    <string name="pregame_controls">Sterowanie</string>
+    <string name="pregame_controls_tilt">Przechylenie (w dół = trafione, w górę = pas)</string>
+    <string name="pregame_controls_touch">Przechylenie + dotyk (lewo = pas, prawo = trafione)</string>
+    <string name="pregame_start">START RUNDY</string>
+    <string name="pregame_edit">Edytuj</string>
+    <string name="pregame_export">Eksportuj JSON</string>
+
+    <!-- Game screen -->
+    <string name="game_place_on_forehead">Przyłóż telefon do czoła</string>
+    <string name="game_forehead_hint">Trzymaj poziomo ekranem do znajomych. Odliczanie wystartuje automatycznie!</string>
+    <string name="game_touch_ready_hint">Trzymaj poziomo albo dotknij poniżej, aby zacząć</string>
+    <string name="game_start_now">ZACZNIJ TERAZ</string>
+    <string name="game_get_ready">PRZYGOTUJ SIĘ!</string>
+    <string name="game_correct">TRAFIONE!</string>
+    <string name="game_pass">PAS!</string>
+    <string name="game_tap_pass">DOTKNIJ\nPAS</string>
+    <string name="game_tap_correct">DOTKNIJ\nTRAFIONE</string>
+    <string name="game_return_neutral">Wyprostuj telefon po kolejne hasło</string>
+    <string name="game_pool_reshuffled">Wszystkie hasła użyte — potasowano od nowa!</string>
+    <string name="game_exit_title">Przerwać obecną rundę?</string>
+    <string name="game_exit_message">Postęp tej rundy zostanie utracony.</string>
+    <string name="game_exit_confirm">Wyjdź</string>
+    <string name="game_exit_cancel">Graj dalej</string>
+    <string name="game_tilt_hint_down">W dół = Trafione</string>
+    <string name="game_tilt_hint_up">W górę = Pas</string>
+    <string name="game_hold_steady">Trzymaj prosto — start za chwilę…</string>
+    <string name="game_streak_badge">🔥 x%1$d</string>
+    <string name="game_pause_title">PAUZA</string>
+    <string name="game_pause_resume">WZNÓW GRĘ</string>
+    <string name="game_pause_skip_word">NOWE HASŁO</string>
+    <string name="game_pause_exit">ZAKOŃCZ RUNDĘ</string>
+    <string name="game_pause_desc">Czas zatrzymany. Możesz poprawić telefon lub podpowiedzi.</string>
+    <string name="game_action_pause">Pauza</string>
+
+    <!-- Challenge modifiers -->
+    <string name="challenge_act_only">Tylko pokaż — bez słów!</string>
+    <string name="challenge_hum_or_sound">Zanuć lub wydaj dźwięki!</string>
+    <string name="challenge_one_word">Podpowiedź jednym słowem!</string>
+    <string name="challenge_yes_no_only">Tylko pytania Tak / Nie!</string>
+    <string name="challenge_no_hands">Opisz BEZ użycia rąk!</string>
+    <string name="challenge_rhyme_clue">Daj rymowaną podpowiedź!</string>
+    <string name="challenge_explain_like_five">Wytłumacz jak 5-latkowi!</string>
+    <string name="challenge_slow_motion">Pantomima w zwolnionym tempie!</string>
+
+    <!-- Round summary -->
+    <string name="summary_title">KONIEC CZASU!</string>
+    <string name="summary_rank_legend">👑 GOAT IMPREZY!</string>
+    <string name="summary_rank_fire">🔥 TOTALNY OGIEŃ!</string>
+    <string name="summary_rank_great">⚡ SOLIDNY VIBE!</string>
+    <string name="summary_rank_fun">💀 ROZGRZEWKA...</string>
+    <string name="summary_score_label">WYNIK</string>
+    <string name="summary_correct_count">%1$d trafione</string>
+    <string name="summary_pass_count">%1$d pominięte</string>
+    <string name="summary_streak_best">🔥 Seria x%1$d</string>
+    <string name="summary_accuracy">Skuteczność %1$d%%</string>
+    <string name="summary_referee_hint">Dotknij hasło, aby skorygować wynik (Trafione ↔ Pas)</string>
+    <string name="summary_filter_all">Wszystkie (%1$d)</string>
+    <string name="summary_filter_correct">Trafione (%1$d)</string>
+    <string name="summary_filter_pass">Pas (%1$d)</string>
+    <string name="summary_no_words">Brak zaliczonych haseł w tej rundzie.</string>
+    <string name="summary_play_again">ZAGRAJ PONOWNIE</string>
+    <string name="summary_back_decks">KATEGORIE</string>
+
+    <!-- Custom deck editor -->
+    <string name="editor_title_new">Nowa własna talia</string>
+    <string name="editor_title_edit">Edytuj własną talię</string>
+    <string name="editor_name_label">Nazwa talii</string>
+    <string name="editor_name_placeholder">np. Piątkowa Ekipa</string>
+    <string name="editor_desc_label">Krótki opis (opcjonalnie)</string>
+    <string name="editor_desc_placeholder">Nasze żarty i imprezowe klasyki</string>
+    <string name="editor_icon_label">Ikona</string>
+    <string name="editor_theme_label">Neonowy motyw karty</string>
+    <string name="editor_adult_label">Oznacz jako talię 18+</string>
+    <string name="editor_words_label">Hasła (%1$d) — min. 5 wymaganych</string>
+    <string name="editor_add_word_placeholder">Wpisz hasło lub wklej wiele linii</string>
+    <string name="editor_add_button">Dodaj</string>
+    <string name="editor_bulk_hint">Wskazówka: wklej listę (jedno hasło na linię), aby dodać wiele naraz.</string>
+    <string name="editor_save">ZAPISZ TALIĘ</string>
+    <string name="editor_delete">Usuń talię</string>
+    <string name="editor_delete_confirm_title">Usunąć tę talię?</string>
+    <string name="editor_delete_confirm_msg">Tej operacji nie można cofnąć.</string>
+    <string name="editor_export">Eksportuj JSON</string>
+    <string name="editor_error_name">Podaj nazwę talii.</string>
+    <string name="editor_error_words">Dodaj przynajmniej 5 unikalnych haseł.</string>
+
+    <!-- Import / Export messages -->
+    <string name="import_success">Zaimportowano talię: %1$s</string>
+    <string name="import_error_size">Plik jest za duży (maks. 512 KB).</string>
+    <string name="import_error_json">Nieprawidłowy format JSON.</string>
+    <string name="import_error_schema">Nieobsługiwana wersja schematu talii.</string>
+    <string name="import_error_title">Brak nazwy talii w pliku JSON.</string>
+    <string name="import_error_few_words">Talia musi zawierać co najmniej 5 haseł.</string>
+    <string name="import_error_many_words">Talia przekracza limit 2000 haseł.</string>
+    <string name="export_success">Wyeksportowano talię do JSON.</string>
+    <string name="export_error">Nie udało się wyeksportować talii.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_section_gameplay">Rozgrywka</string>
+    <string name="settings_round_duration">Czas rundy</string>
+    <string name="settings_sound">Imprezowe dźwięki</string>
+    <string name="settings_sound_desc">Syntezowane efekty przy odliczaniu, trafieniu i pasie</string>
+    <string name="settings_vibration">Wibracje (haptyka)</string>
+    <string name="settings_vibration_desc">Wibracja przy punkcie, pasie i końcu czasu</string>
+    <string name="settings_touch">Sterowanie dotykowe</string>
+    <string name="settings_touch_desc">Lewa strona ekranu = pas, prawa = trafione</string>
+    <string name="settings_hints">Podpowiedzi dla tłumaczących</string>
+    <string name="settings_hints_desc">Pokazuje krótkie skojarzenia pod hasłem, żeby łatwiej je opisać</string>
+    <string name="settings_challenge">Tryb wyzwań / kalambury</string>
+    <string name="settings_challenge_desc">Losuje dodatkową zasadę do każdego hasła</string>
+    <string name="settings_section_content">Treść i język</string>
+    <string name="settings_adult">Pokaż Strefę 18+</string>
+    <string name="settings_adult_desc">Odblokowuje 8 pikantnych kategorii dla dorosłych w osobnej strefie</string>
+    <string name="settings_ui_language">Język aplikacji</string>
+    <string name="settings_word_language">Język haseł w taliach</string>
+    <string name="settings_lang_system">Systemowy</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_pl">Polski</string>
+    <string name="settings_reset_session">Resetuj użyte hasła</string>
+    <string name="settings_reset_session_desc">Pozwala ponownie wylosować hasła użyte w tej sesji</string>
+    <string name="settings_reset_done">Pula haseł została zresetowana!</string>
+    <string name="settings_section_about">O aplikacji</string>
+    <string name="settings_about_desc">HeadFlip v%1$s • Open Source (GNU GPL-3.0)\n100%% offline • Bez reklam • Bez śledzenia</string>
+
+    <!-- Common -->
+    <string name="action_back">Wróć</string>
+    <string name="action_cancel">Anuluj</string>
+    <string name="action_delete">Usuń</string>
+    <string name="action_close">Zamknij</string>
+</resources>

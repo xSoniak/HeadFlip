@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="HeadFlip Logo">
+  <defs>
+    <!-- Background gradients -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151130"/>
+      <stop offset="55%" stop-color="#0B0B1A"/>
+      <stop offset="100%" stop-color="#07070F"/>
+    </linearGradient>
+    <radialGradient id="ambientViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B3DFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8B3DFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ambientCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tileBorder" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B3DFF"/>
+      <stop offset="50%" stop-color="#FF2E93"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+
+    <!-- Head silhouette gradients -->
+    <linearGradient id="headStroke" x1="120" y1="265" x2="360" y2="265" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A3DFF"/>
+      <stop offset="48%" stop-color="#6A6BFF"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <linearGradient id="headFill" x1="125" y1="120" x2="355" y2="415" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A153A" stop-opacity="0.93"/>
+      <stop offset="100%" stop-color="#0C0E20" stop-opacity="0.97"/>
+    </linearGradient>
+
+    <!-- Forehead card / phone slab gradients -->
+    <linearGradient id="cardGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#4A5BFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8B3DFF" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#70FAFF"/>
+      <stop offset="50%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#38B6FF"/>
+    </linearGradient>
+    <linearGradient id="cardSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <!-- Up arrow (PASS - Hot Magenta -> Violet) -->
+    <linearGradient id="upArrowGrad" x1="425" y1="185" x2="340" y2="65" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B3DFF"/>
+      <stop offset="46%" stop-color="#DA32A8"/>
+      <stop offset="100%" stop-color="#FF2E93"/>
+    </linearGradient>
+
+    <!-- Down arrow (CORRECT - Electric Cyan -> Neon Mint) -->
+    <linearGradient id="downArrowGrad" x1="425" y1="215" x2="365" y2="315" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0095FF"/>
+      <stop offset="48%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#00F5A0"/>
+    </linearGradient>
+
+    <!-- Subtle neon glow filters -->
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowCard" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="7.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="-56" y="-34" width="112" height="68" rx="15"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main emblem optically centered inside 512x512 -->
+  <g transform="translate(-22, 6)">
+    <!-- Head silhouette -->
+    <path d="M 150 388 C 162 358, 168 336, 162 312 C 154 294, 132 272, 128 228 C 124 164, 168 118, 232 118 C 276 118, 308 138, 324 168 C 332 183, 336 200, 335 216 C 334 228, 331 238, 333 246 C 335 253, 342 262, 349 274 C 354 282, 350 291, 340 294 L 333 296 C 332 302, 337 306, 338 311 C 339 315, 335 320, 330 322 C 334 326, 334 332, 329 336 C 326 339, 327 347, 324 356 C 320 370, 306 376, 286 374 L 264 371 C 256 385, 253 400, 252 414 C 214 414, 180 400, 150 388 Z" fill="url(#headFill)"/>
+    <path d="M 220 322 C 225 343, 237 357, 256 365 L 266 370 C 257 385, 253 399, 252 412 C 228 396, 217 366, 220 322 Z" fill="#5A6CFF" opacity="0.16"/>
+    <path d="M 150 388 C 162 358, 168 336, 162 312 C 154 294, 132 272, 128 228 C 124 164, 168 118, 232 118 C 276 118, 308 138, 324 168 C 332 183, 336 200, 335 216 C 334 228, 331 238, 333 246 C 335 253, 342 262, 349 274 C 354 282, 350 291, 340 294 L 333 296 C 332 302, 337 306, 338 311 C 339 315, 335 320, 330 322 C 334 326, 334 332, 329 336 C 326 339, 327 347, 324 356 C 320 370, 306 376, 286 374 L 264 371 C 256 385, 253 400, 252 414 C 214 414, 180 400, 150 388 Z" fill="none" stroke="url(#headStroke)" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" filter="url(#glowSoft)"/>
+    <path d="M 218 318 C 223 341, 236 356, 256 365 L 276 373" fill="none" stroke="url(#headStroke)" stroke-width="6.5" stroke-linecap="round" opacity="0.88"/>
+
+    <!-- Glowing card / phone held at forehead -->
+    <g transform="translate(296, 198) rotate(-19)">
+      <!-- Depth rim -->
+      <rect x="-64" y="-31" width="112" height="68" rx="15" fill="#0B132B" fill-opacity="0.55" stroke="#00C8FF" stroke-width="4.5" opacity="0.55"/>
+      <!-- Main card body -->
+      <rect x="-56" y="-34" width="112" height="68" rx="15" fill="#0B1228" fill-opacity="0.68"/>
+      <rect x="-56" y="-34" width="112" height="68" rx="15" fill="url(#cardGlass)"/>
+      <!-- Single clean glass sheen on right side -->
+      <polygon points="8,-40 62,-40 34,40 -14,40" fill="url(#cardSheen)" clip-path="url(#cardClip)"/>
+      <!-- Crisp glowing cyan outline -->
+      <rect x="-56" y="-34" width="112" height="68" rx="15" fill="none" stroke="url(#cardStroke)" stroke-width="7.5" filter="url(#glowCard)"/>
+    </g>
+
+    <!-- UP Flip Arrow (Magenta -> Violet) -->
+    <path d="M 404.61 172.42 L 427.90 166.61 A 138.00 138.00 0 0 0 384.54 95.85 L 393.72 85.28 L 343.23 84.02 L 359.61 124.53 L 368.79 113.96 A 114.00 114.00 0 0 1 404.61 172.42 Z" fill="url(#upArrowGrad)" filter="url(#glowSoft)"/>
+
+    <!-- DOWN Flip Arrow (Cyan -> Neon Mint) -->
+    <path d="M 407.72 207.95 L 431.66 209.63 A 138.00 138.00 0 0 1 412.29 271.08 L 424.29 278.29 L 376.66 295.09 L 379.72 251.50 L 391.72 258.71 A 114.00 114.00 0 0 0 407.72 207.95 Z" fill="url(#downArrowGrad)" filter="url(#glowSoft)"/>
+  </g>
+</svg>
