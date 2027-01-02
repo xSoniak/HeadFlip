@@ -1,6 +1,12 @@
 package app.headflip.domain
 
 import app.headflip.domain.model.NeonTheme
+import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.builtins.MapSerializer
+import kotlinx.serialization.builtins.serializer
+import kotlinx.serialization.json.Json
+import java.io.File
+import java.util.concurrent.Executors
 import kotlin.random.Random
 
 data class DrawnWord(
@@ -14,7 +20,8 @@ data class DeckWordPool(
     val deckIcon: String,
     val deckTheme: NeonTheme,
     val words: List<String>,
-    val hints: Map<String, String> = emptyMap()
+    val hints: Map<String, String> = emptyMap(),
+    val langCode: String? = null
 )
 
 data class DrawnPoolWord(
@@ -28,13 +35,31 @@ data class DrawnPoolWord(
 )
 
 /**
- * Tracks used words per (deckId, langCode) across rounds within an app session
+ * Tracks used words per (deckId, langCode) across rounds and app restarts
  * so players do not see repeated words until the deck(s) are exhausted.
  */
 class SessionWordTracker(
-    private val random: Random = Random.Default
+    private val random: Random = Random.Default,
+    private val storageFile: File? = null,
+    private val synchronousPersist: Boolean = false
 ) {
+    private val json = Json {
+        ignoreUnknownKeys = true
+    }
+    private val storageSerializer = MapSerializer(String.serializer(), ListSerializer(String.serializer()))
+    private val ioExecutor = if (storageFile != null && !synchronousPersist) {
+        Executors.newSingleThreadExecutor { runnable ->
+            Thread(runnable, "headflip-word-tracker-io").apply { isDaemon = true }
+        }
+    } else {
+        null
+    }
+
     private val usedWordsByKey = mutableMapOf<String, MutableSet<String>>()
+
+    init {
+        loadFromDisk()
+    }
 
     private fun key(deckId: String, langCode: String): String = "$deckId::$langCode"
 
@@ -56,36 +81,42 @@ class SessionWordTracker(
 
         val chosen = remaining[random.nextInt(remaining.size)]
         used.add(chosen)
+        schedulePersistLocked()
         return DrawnWord(word = chosen, poolWasReset = poolReset)
     }
 
     @Synchronized
     fun drawNextFromPools(pools: List<DeckWordPool>, langCode: String): DrawnPoolWord? {
-        data class Candidate(val pool: DeckWordPool, val word: String)
+        data class Candidate(val pool: DeckWordPool, val word: String, val effectiveLang: String)
 
         val allCandidates = pools.flatMap { pool ->
+            val poolLang = pool.langCode?.takeIf { it.isNotBlank() } ?: langCode
             pool.words.map { it.trim() }
                 .filter { it.isNotEmpty() }
                 .distinct()
-                .map { word -> Candidate(pool, word) }
+                .map { word -> Candidate(pool, word, poolLang) }
         }
         if (allCandidates.isEmpty()) return null
 
         var remaining = allCandidates.filter { candidate ->
-            val used = usedWordsByKey[key(candidate.pool.deckId, langCode)]
+            val used = usedWordsByKey[key(candidate.pool.deckId, candidate.effectiveLang)]
             used == null || candidate.word !in used
         }
 
         var poolReset = false
         if (remaining.isEmpty()) {
-            pools.forEach { pool -> usedWordsByKey[key(pool.deckId, langCode)]?.clear() }
+            pools.forEach { pool ->
+                val poolLang = pool.langCode?.takeIf { it.isNotBlank() } ?: langCode
+                usedWordsByKey[key(pool.deckId, poolLang)]?.clear()
+            }
             remaining = allCandidates
             poolReset = true
         }
 
         val chosen = remaining[random.nextInt(remaining.size)]
-        val used = usedWordsByKey.getOrPut(key(chosen.pool.deckId, langCode)) { mutableSetOf() }
+        val used = usedWordsByKey.getOrPut(key(chosen.pool.deckId, chosen.effectiveLang)) { mutableSetOf() }
         used.add(chosen.word)
+        schedulePersistLocked()
 
         return DrawnPoolWord(
             deckId = chosen.pool.deckId,
@@ -109,11 +140,64 @@ class SessionWordTracker(
     @Synchronized
     fun resetDeck(deckId: String) {
         val prefix = "$deckId::"
-        usedWordsByKey.keys.removeAll { it.startsWith(prefix) }
+        val changed = usedWordsByKey.keys.removeAll { it.startsWith(prefix) }
+        if (changed) schedulePersistLocked()
     }
 
     @Synchronized
     fun resetAll() {
-        usedWordsByKey.clear()
+        if (usedWordsByKey.isNotEmpty()) {
+            usedWordsByKey.clear()
+            schedulePersistLocked()
+        }
+    }
+
+    fun flush() {
+        ioExecutor?.submit {}?.get()
+    }
+
+    private fun loadFromDisk() {
+        val file = storageFile ?: return
+        if (!file.isFile) return
+        runCatching {
+            val raw = file.readText(Charsets.UTF_8)
+            val decoded = json.decodeFromString(storageSerializer, raw)
+            synchronized(this) {
+                usedWordsByKey.clear()
+                decoded.forEach { (k, values) ->
+                    val cleaned = values.map { it.trim() }.filter { it.isNotEmpty() }.toMutableSet()
+                    if (cleaned.isNotEmpty()) {
+                        usedWordsByKey[k] = cleaned
+                    }
+                }
+            }
+        }
+    }
+
+    private fun schedulePersistLocked() {
+        val file = storageFile ?: return
+        val snapshot = usedWordsByKey
+            .filterValues { it.isNotEmpty() }
+            .mapValues { (_, set) -> set.toList() }
+
+        val writeTask = {
+            runCatching {
+                file.parentFile?.mkdirs()
+                val encoded = json.encodeToString(storageSerializer, snapshot)
+                val tmp = File(file.parentFile, "${file.name}.tmp")
+                tmp.writeText(encoded, Charsets.UTF_8)
+                if (!tmp.renameTo(file)) {
+                    file.writeText(encoded, Charsets.UTF_8)
+                    tmp.delete()
+                }
+            }
+            Unit
+        }
+
+        if (synchronousPersist || ioExecutor == null) {
+            writeTask()
+        } else {
+            ioExecutor.execute(writeTask)
+        }
     }
 }

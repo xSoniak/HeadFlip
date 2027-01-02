@@ -2,6 +2,15 @@
 
 All notable changes to **HeadFlip** will be documented in this file.
 
+## [27.7.0] - 2027-01-02
+
+### Added
+- **2.5× Massive Word Bank Expansion (38,058 Unique Short Words):** Expanded **all 27 built-in categories** (from `14,963` to **`38,058`** unique 1–3 word cards: **`19,787` PL + `18,271` EN**), with **522–973 unique cards per language** in every deck (`932` Polish cards in *Polska*) and 100% tailored explainer hints (`💡`).
+- **Persistent Played-Word History Across Sessions:** `SessionWordTracker` now saves played words to local app storage (`used_words_history.json`) so cards never repeat even after closing and reopening the app across multiple game nights — until a deck is completely exhausted or manually reset in **Settings → Reset played words**.
+
+### Fixed
+- **Consistent Language Tracking in Party Mix:** Ensured language-restricted decks (such as *Polska*) always track played cards under their canonical language key both solo and inside multi-deck mixes.
+
 ## [26.6.1] - 2026-12-27
 
 ### Fixed & Improved

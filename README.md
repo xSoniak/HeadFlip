@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Game-Open%20Source%20Party%20Game-FF2E93?style=for-the-badge" alt="Open-Source Party Game" />
   <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-00F0FF?style=for-the-badge" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/Offline-100%25%20No%20Internet-00F5A0?style=for-the-badge" alt="100% Offline" />
-  <img src="https://img.shields.io/badge/Decks-27%20Categories%20%7C%2014%2C963%20Words-8B3DFF?style=for-the-badge" alt="27 Categories" />
+  <img src="https://img.shields.io/badge/Decks-27%20Categories%20%7C%2038%2C058%20Words-8B3DFF?style=for-the-badge" alt="27 Categories" />
   <img src="https://img.shields.io/badge/License-GNU%20GPL--3.0-FFB800?style=for-the-badge" alt="GNU GPL-3.0" />
 </p>
 
@@ -77,13 +77,14 @@
 5. After time's up, review the round and **tap any word** on the scoreboard to flip its result (*Got it ↔ Pass*) if there was a close call!
 
 ### Key Features
-- **27 Built-in Categories (14,963 unique short words, EN & PL):** Every built-in word is **1–3 words long** for fast reading and includes optional **on-screen explainer hints (`💡`)** so friends never get stuck describing tricky cards.
-  - **19 Standard Party Categories:** Poland *(PL-only)*, Pop Culture & Memes, Brands & Logos, Games/IT & Tech, Retro 90s & 2000s, Movies & Series, Music, Emotions & Vibes, Actions & Charades, School & Campus, Cars & Motors, Famous People, Superheroes & Magic, Food & Drinks, Sports & Travel, Animals, Jobs & Characters, Everyday Objects, Cartoons & Fairytales.
+- **27 Built-in Categories (38,058 unique short words — 19,787 PL & 18,271 EN):** Every category holds **520–970+ unique 1–3 word cards** per language with optional **on-screen explainer hints (`💡`)** so friends never get stuck describing tricky cards.
+  - **19 Standard Party Categories:** Poland *(PL-only, 932 words)*, Pop Culture & Memes, Brands & Logos, Games/IT & Tech, Retro 90s & 2000s, Movies & Series, Music, Emotions & Vibes, Actions & Charades, School & Campus, Cars & Motors, Famous People, Superheroes & Magic, Food & Drinks, Sports & Travel, Animals, Jobs & Characters, Everyday Objects, Cartoons & Fairytales.
   - **8 Opt-In After Dark 18+ Categories** *(unlocked in Settings in a dedicated crimson 18+ zone & filter)*: Party 18+, Drinks/Bars & Clubs, Dating/Tinder & Exes, Spicy & Bedroom, Party Slang & Drama, Dark Humor & Taboo, Casino & Hustle, Adulting & Office.
+- **Zero-Repeat History Across Sessions:** Played words are persisted locally across app restarts so your group won't see repeats over multiple game nights until a deck is finished (or reset anytime in Settings).
 - **Immersive 3D Stage Mode:** Sweeping club spotlights, a glass stage card that tilts in 3D with your phone, live **🔥 Streak** counter, final-10s urgency glow, and an in-round **Pause** overlay (freeze clock, toggle hints, skip card).
 - **Challenge / Charades Mode:** Random per-card rules (*Act it out*, *Hum/sounds only*, *One-word clue*, *Yes/No only*, *No hands*, *Rhyming clue*, *Explain like I'm 5*, *Slow-motion mime*).
 - **Custom Decks + JSON Import/Export (in Settings):** Create your own inside-joke decks (bulk paste supported), edit/delete them, and share decks as `.json` files via Android Storage Access Framework.
-- **Synthesized PCM Audio & Haptics:** All arcade sound effects are synthesized locally in code — tiny APK (`~2.7 MB`), zero copyrighted audio blobs, instant response.
+- **Synthesized PCM Audio & Haptics:** All arcade sound effects are synthesized locally in code — tiny APK (`~3.6 MB`), zero copyrighted audio blobs, instant response.
 - **100% Offline & Private:** No `INTERNET` permission, no telemetry, licensed under **GNU GPL-3.0**.
 
 ### Custom Deck JSON Format
@@ -127,13 +128,14 @@ Supported `theme` values: `NEON_VIOLET`, `NEON_CYAN`, `NEON_PINK`, `NEON_LIME`, 
 5. Po zakończeniu rundy sprawdź wynik i w razie spornej sytuacji **dotknij dowolnego hasła na liście**, aby skorygować jego status (*Trafione ↔ Pas*) — wynik, skuteczność i ranga przeliczą się na żywo!
 
 ### Najważniejsze funkcje gry
-- **27 wbudowanych kategorii (14 963 krótkich haseł — 7 590 PL i 7 373 EN):** Każde hasło ma **maksymalnie 1–3 słowa** oraz opcjonalne **podpowiedzi skojarzeniowe (`💡`)** dla osób tłumaczących.
-  - **19 kategorii standardowych:** 🇵🇱 Polska *(widoczna w języku polskim)*, Popkultura i memy, Marki i loga, Gry/IT i technologia, Retro i lata 90./2000., Filmy i seriale, Muzyka, Emocje/miny i stany, Akcje i pantomima, Szkoła i studia, Motoryzacja, Znane osoby, Superbohaterowie i magia, Jedzenie i picie, Sport i podróże, Zwierzęta, Zawody i postacie, Przedmioty, Bajki i kreskówki.
+- **27 wbudowanych kategorii (38 058 krótkich haseł — 19 787 PL i 18 271 EN):** Każda kategoria ma **520–970+ unikalnych haseł** (maks. 1–3 słowa) na język oraz opcjonalne **podpowiedzi skojarzeniowe (`💡`)** dla osób tłumaczących.
+  - **19 kategorii standardowych:** 🇵🇱 Polska *(widoczna w języku polskim, 932 hasła)*, Popkultura i memy, Marki i loga, Gry/IT i technologia, Retro i lata 90./2000., Filmy i seriale, Muzyka, Emocje/miny i stany, Akcje i pantomima, Szkoła i studia, Motoryzacja, Znane osoby, Superbohaterowie i magia, Jedzenie i picie, Sport i podróże, Zwierzęta, Zawody i postacie, Przedmioty, Bajki i kreskówki.
   - **8 kategorii w oddzielnej Strefie 18+** *(odblokowywane w Ustawieniach — własny karmazynowy dział i zakładka filtra `🔞 18+`)*: Domówka 18+, Alko/bary i kluby, Randki/Tinder i ex, Seks i sypialnia, Imprezowy slang i dramy, Czarny humor i tabu, Kasyno i przekręty, Dorosłość i korpo.
+- **Brak powtórek między sesjami:** Zagrane hasła zapisują się lokalnie na urządzeniu (również po zamknięciu aplikacji), więc nie powtórzą się przez wiele spotkań aż do wyczerpania całej talii lub ręcznego resetu w Ustawieniach.
 - **Immersyjny Stage Mode 3D:** Klubowe reflektory, szklana karta hasła reagująca 3D na przechył telefonu, licznik serii **`🔥 x2+`**, winieta ostatnich 10 sekund oraz pełna **Pauza (`⏸`)** (zamrożenie czasu, przełączanie podpowiedzi na żywo, wymiana hasła).
 - **Tryb wyzwań / kalambury:** 8 losowych zasad na kartę (*Tylko pokaż*, *Zanuć/dźwięki*, *Jedno słowo*, *Tylko Tak/Nie*, *Bez rąk*, *Rym*, *Jak 5-latkowi*, *Zwolnione tempo*).
 - **Własne talie i JSON (w Ustawieniach):** Twórz własne kategorie z żartami swojej ekipy (wklejanie listy linia po linii), edytuj je oraz importuj/eksportuj pliki `.json`.
-- **Syntezowane dźwięki PCM i haptyka:** Wszystkie efekty dźwiękowe są generowane lokalnie w kodzie — lekkie APK (`~2,7 MB`) i zerowe opóźnienia.
+- **Syntezowane dźwięki PCM i haptyka:** Wszystkie efekty dźwiękowe są generowane lokalnie w kodzie — lekkie APK (`~3,6 MB`) i zerowe opóźnienia.
 - **Prywatność i Open Source:** Brak uprawnienia `INTERNET`, brak reklam i śledzenia, otwarty kod na licencji **GNU GPL-3.0**.
 
 ### Pobieranie i budowanie ze źródeł

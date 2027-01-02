@@ -7,6 +7,8 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import java.io.File
+import java.nio.file.Files
 import kotlin.random.Random
 
 class SessionWordTrackerTest {
@@ -79,5 +81,37 @@ class SessionWordTrackerTest {
     fun `returns null for empty word pool`() {
         val tracker = SessionWordTracker()
         assertNull(tracker.drawNext("empty", "en", listOf("  ", "")))
+    }
+
+    @Test
+    fun `persists used words across restarts until reset or exhausted`() {
+        val tempDir = Files.createTempDirectory("headflip_tracker_test").toFile()
+        val storageFile = File(tempDir, "used_words_history.json")
+        try {
+            val pool = listOf("Alpha", "Beta", "Gamma", "Delta", "Epsilon")
+            val firstSession = SessionWordTracker(Random(10), storageFile = storageFile, synchronousPersist = true)
+            val drawnFirst = listOf(
+                firstSession.drawNext("movies", "en", pool)!!.word,
+                firstSession.drawNext("movies", "en", pool)!!.word,
+                firstSession.drawNext("movies", "en", pool)!!.word
+            )
+            assertTrue(storageFile.isFile)
+
+            // Simulate closing and reopening the app
+            val secondSession = SessionWordTracker(Random(99), storageFile = storageFile, synchronousPersist = true)
+            assertEquals(2, secondSession.remainingCount("movies", "en", pool))
+            val drawnSecond = listOf(
+                secondSession.drawNext("movies", "en", pool)!!.word,
+                secondSession.drawNext("movies", "en", pool)!!.word
+            )
+            assertEquals(pool.toSet(), (drawnFirst + drawnSecond).toSet())
+
+            // Reset persists empty history
+            secondSession.resetAll()
+            val thirdSession = SessionWordTracker(Random(5), storageFile = storageFile, synchronousPersist = true)
+            assertEquals(5, thirdSession.remainingCount("movies", "en", pool))
+        } finally {
+            tempDir.deleteRecursively()
+        }
     }
 }

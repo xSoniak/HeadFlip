@@ -111,7 +111,8 @@ class GameViewModel(
                     deckIcon = deck.icon,
                     deckTheme = deck.theme,
                     words = deck.wordsForLanguage(effectiveLang),
-                    hints = deck.hintsForLanguage(effectiveLang)
+                    hints = deck.hintsForLanguage(effectiveLang),
+                    langCode = effectiveLang
                 )
             }
 

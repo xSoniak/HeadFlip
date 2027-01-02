@@ -9,7 +9,7 @@ import java.io.File
 class BuiltInDecksIntegrityTest {
 
     @Test
-    fun `all 27 built-in decks have 250+ unique short words (max 3 words) and full explainer hints`() {
+    fun `all 27 built-in decks have 500+ unique short words (max 3 words) and full explainer hints`() {
         val candidateDirs = listOf(
             File("src/main/assets/decks"),
             File("app/src/main/assets/decks")
@@ -27,7 +27,7 @@ class BuiltInDecksIntegrityTest {
         var polandDeckFound = false
 
         fun verifyLanguage(fileName: String, lang: String, words: List<String>, hints: Map<String, String>) {
-            assertTrue("Expected >= 250 $lang words in $fileName, got ${words.size}", words.size >= 250)
+            assertTrue("Expected >= 500 $lang words in $fileName, got ${words.size}", words.size >= 500)
             assertEquals(
                 "Duplicate $lang words in $fileName",
                 words.size,
@@ -45,6 +45,11 @@ class BuiltInDecksIntegrityTest {
                     !hint.isNullOrBlank()
                 )
             }
+            val wordSet = words.toSet()
+            assertTrue(
+                "Orphan hint keys found in $fileName ($lang)",
+                hints.keys.all { it in wordSet }
+            )
         }
 
         for (file in files) {

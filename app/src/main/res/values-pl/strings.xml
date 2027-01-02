@@ -159,8 +159,8 @@
     <string name="settings_lang_en">English</string>
     <string name="settings_lang_pl">Polski</string>
     <string name="settings_reset_session">Resetuj użyte hasła</string>
-    <string name="settings_reset_session_desc">Pozwala ponownie wylosować hasła użyte w tej sesji</string>
-    <string name="settings_reset_done">Pula haseł została zresetowana!</string>
+    <string name="settings_reset_session_desc">Czyści zapisaną historię zagranych haseł ze wszystkich sesji</string>
+    <string name="settings_reset_done">Historia użytych haseł została zresetowana!</string>
     <string name="settings_section_about">O aplikacji</string>
     <string name="settings_about_desc">HeadFlip v%1$s • Open Source (GNU GPL-3.0)\n100%% offline • Bez reklam • Bez śledzenia</string>
 
